@@ -1708,3 +1708,225 @@ footer,
 .light-mode .target-cursor-corner {
   border-color: #0284C7 !important;
 }
+
+/* ==========================================================================
+   MOBILE OPTIMIZATIONS — Full Responsive Overhaul
+   ========================================================================== */
+
+/* -- Disable cursor effects & canvas on touch devices -- */
+@media (hover: none) and (pointer: coarse) {
+  .cursor-trail,
+  .target-cursor-wrapper { display: none !important; }
+
+  * { cursor: auto !important; }
+
+  /* Disable particle canvas on mobile for performance */
+  #particleCanvas { display: none; }
+
+  /* Show hero content even without canvas background */
+  .hero-section {
+    background: linear-gradient(135deg, #0a0f1e 0%, #0D1117 60%, #0a1628 100%);
+  }
+
+  /* Skills flip cards: tap to flip instead of hover */
+  .flip-card:active .flip-card-inner,
+  .flip-card.tapped .flip-card-inner {
+    transform: rotateY(180deg);
+  }
+}
+
+/* ==========================================================================
+   BREAKPOINT: Tablet (max 992px)
+   ========================================================================== */
+@media (max-width: 992px) {
+  /* Container */
+  .container { padding: 0 1.5rem; }
+
+  /* Section spacing */
+  .section { padding: 4rem 0; }
+
+  /* Hero */
+  .hero-content h1 { font-size: clamp(1.8rem, 5vw, 3rem); }
+  .cta-buttons { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .cta-buttons .btn { width: 100%; text-align: center; }
+
+  /* Projects grid */
+  .projects-grid { grid-template-columns: 1fr; }
+  .project-card.featured { grid-template-columns: 1fr; }
+  .project-preview { min-height: 220px; }
+
+  /* Split / contact layout */
+  .split-layout, .contact-layout { grid-template-columns: 1fr; gap: 2rem; }
+
+  /* Cert cards */
+  .premium-cert-card,
+  .premium-cert-card.layout-right {
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+}
+
+/* ==========================================================================
+   BREAKPOINT: Mobile (max 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  /* -- Typography scale -- */
+  h1 { font-size: clamp(1.6rem, 6vw, 2.4rem); }
+  h2 { font-size: clamp(1.3rem, 4vw, 1.8rem); }
+  .section-title { font-size: clamp(1.5rem, 5vw, 2rem); margin-bottom: 2rem; }
+
+  /* -- Container -- */
+  .container { padding: 0 1.2rem; }
+  .section { padding: 3rem 0; }
+
+  /* -- Navbar -- */
+  .nav-links { display: none; }
+  .mobile-menu-btn {
+    display: flex;
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    cursor: pointer;
+    padding: 0.5rem;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* -- Mobile nav drawer -- */
+  .mobile-nav {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.35s ease;
+    padding: 0;
+  }
+  .mobile-nav.active {
+    max-height: 400px;
+    padding: 1rem 0;
+  }
+  .mobile-nav ul { gap: 0; }
+  .mobile-nav a {
+    display: block;
+    padding: 0.85rem 1.5rem;
+    font-size: 1rem;
+    min-height: 44px;
+    line-height: 1.5;
+  }
+
+  /* -- Hero section -- */
+  .hero-section { padding: 6rem 1.2rem 4rem; min-height: 100svh; }
+  .hero-content { text-align: center; }
+  .hero-content h1 { font-size: clamp(1.5rem, 7vw, 2.2rem); }
+  .hero-content h2 { font-size: clamp(0.9rem, 3.5vw, 1.2rem); }
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+  }
+  .cta-buttons .btn {
+    width: 100%;
+    max-width: 320px;
+    min-height: 48px;
+    font-size: 0.9rem;
+  }
+
+  /* -- Terminal -- */
+  .terminal-container { gap: 1rem; }
+  .terminal-body { height: 260px; padding: 14px; font-size: 0.82rem; }
+  .terminal-header { padding: 0.6rem 1rem; }
+  .terminal-commands {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.75rem;
+  }
+  .cmd-btn {
+    font-size: 0.75rem;
+    padding: 0.45rem 0.8rem;
+    min-height: 36px;
+  }
+  .terminal-input-line {
+    font-size: 0.82rem;
+    gap: 0.4rem;
+  }
+
+  /* -- Project cards -- */
+  .projects-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .project-card { padding: 1.5rem; }
+  .project-preview {
+    min-height: 200px;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .project-card .tech-tags { flex-wrap: wrap; gap: 0.4rem; }
+  .tech-tag { font-size: 0.72rem; padding: 0.25rem 0.6rem; }
+  .project-highlights li { font-size: 0.88rem; }
+
+  /* -- Skills marquee -- */
+  .marquee-container::before,
+  .marquee-container::after { width: 40px; }
+  .flip-card { width: 160px; height: 130px; }
+  .flip-card-front,
+  .flip-card-back { font-size: 0.85rem; }
+
+  /* -- Stats -- */
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+  .stat-card { padding: 1.2rem; }
+  .stat-number { font-size: 1.8rem; }
+
+  /* -- Certifications -- */
+  .certifications-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+  .cert-image-container { padding-top: 60%; }
+
+  /* -- Coursework tags -- */
+  .course-tag { font-size: 0.75rem; padding: 0.3rem 0.7rem; }
+
+  /* -- Contact page pill -- */
+  .contact-hero { padding: 5rem 1.2rem 1.5rem; }
+  .contact-email-pill { padding: 1rem 1.5rem; border-radius: 999px; }
+  .contact-email-pill span { font-size: clamp(0.9rem, 5vw, 1.6rem); white-space: normal; word-break: break-all; text-align: center; }
+  .contact-socials { flex-wrap: wrap; gap: 1.2rem; }
+  .contact-footer-bar { padding: 1rem 1.2rem; }
+
+  /* -- Footer -- */
+  .footer-content { flex-direction: column; gap: 1rem; text-align: center; }
+  .social-links { justify-content: center; }
+
+  /* -- Scroll-to-top -- */
+  .scroll-to-top { bottom: 1.2rem; right: 1.2rem; width: 42px; height: 42px; }
+
+  /* -- Buttons touch target -- */
+  .btn { min-height: 44px; padding: 0.75rem 1.4rem; }
+
+  /* -- Section title underline -- */
+  .section-title::after { width: 60px; }
+
+  /* -- Premium cert cards -- */
+  .cert-content h3 { font-size: 1.1rem; }
+  .cert-content p { font-size: 0.85rem; }
+
+  /* -- Split layout -- */
+  .split-layout { grid-template-columns: 1fr; gap: 2rem; }
+
+  /* -- Info items -- */
+  .info-item { font-size: 0.9rem; }
+}
+
+/* ==========================================================================
+   BREAKPOINT: Small phones (max 480px)
+   ========================================================================== */
+@media (max-width: 480px) {
+  .hero-content h1 { font-size: clamp(1.3rem, 8vw, 1.8rem); }
+  .section-title { font-size: 1.4rem; }
+  .terminal-body { height: 220px; font-size: 0.78rem; }
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .flip-card { width: 140px; height: 120px; }
+  .project-card { padding: 1.2rem; }
+  .contact-email-pill span { font-size: clamp(0.8rem, 4.5vw, 1.2rem); }
+  .cta-buttons .btn { font-size: 0.85rem; }
+
+  /* Nav container padding */
+  .nav-container { padding: 0 1rem; }
+}

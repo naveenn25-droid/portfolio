@@ -28,13 +28,37 @@ document.addEventListener('DOMContentLoaded', () => {
 
   mobileMenuBtn.addEventListener('click', () => {
     mobileNav.classList.toggle('active');
+    mobileMenuBtn.setAttribute('aria-expanded', mobileNav.classList.contains('active'));
   });
 
   mobileLinks.forEach(link => {
     link.addEventListener('click', () => {
       mobileNav.classList.remove('active');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
     });
   });
+
+  // Close mobile nav when tapping outside
+  document.addEventListener('click', (e) => {
+    if (!mobileNav.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+      mobileNav.classList.remove('active');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // ── Touch / Mobile Optimizations ──
+  const isTouchDevice = window.matchMedia('(hover: none) and (pointer: coarse)').matches;
+
+  if (isTouchDevice) {
+    // Disable particle canvas on mobile for performance
+    const canvas = document.getElementById('particleCanvas');
+    if (canvas) canvas.style.display = 'none';
+
+    // Tap-to-flip skill cards (hover doesn't work on touch)
+    document.querySelectorAll('.flip-card').forEach(card => {
+      card.addEventListener('click', () => card.classList.toggle('tapped'));
+    });
+  }
 
   // Custom ball cursor trail removed - TargetCursor handles custom cursor
 
