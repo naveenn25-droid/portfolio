@@ -1710,7 +1710,7 @@ footer,
 }
 
 /* ==========================================================================
-   MOBILE OPTIMIZATIONS — Full Responsive Overhaul
+   MOBILE OPTIMIZATIONS ï¿½ Full Responsive Overhaul
    ========================================================================== */
 
 /* -- Disable cursor effects & canvas on touch devices -- */
@@ -1720,12 +1720,10 @@ footer,
 
   * { cursor: auto !important; }
 
-  /* Disable particle canvas on mobile for performance */
-  #particleCanvas { display: none; }
 
   /* Show hero content even without canvas background */
   .hero-section {
-    background: linear-gradient(135deg, #0a0f1e 0%, #0D1117 60%, #0a1628 100%);
+    background: var(--bg-primary);
   }
 
   /* Skills flip cards: tap to flip instead of hover */

@@ -50,9 +50,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const isTouchDevice = window.matchMedia('(hover: none) and (pointer: coarse)').matches;
 
   if (isTouchDevice) {
-    // Disable particle canvas on mobile for performance
-    const canvas = document.getElementById('particleCanvas');
-    if (canvas) canvas.style.display = 'none';
+    // Tap-to-flip skill cards (hover doesn't work on touch)
 
     // Tap-to-flip skill cards (hover doesn't work on touch)
     document.querySelectorAll('.flip-card').forEach(card => {
@@ -175,14 +173,14 @@ document.addEventListener('DOMContentLoaded', () => {
     canvas.height = window.innerHeight;
 
     let particlesArray = [];
-    const numberOfParticles = 100;
+    const numberOfParticles = 90;
 
     let mouse = { x: null, y: null };
-    canvas.addEventListener('mousemove', (e) => {
+    window.addEventListener('mousemove', (e) => {
       mouse.x = e.clientX;
       mouse.y = e.clientY;
     });
-    canvas.addEventListener('mouseleave', () => {
+    window.addEventListener('mouseleave', () => {
       mouse.x = null;
       mouse.y = null;
     });
@@ -191,10 +189,10 @@ document.addEventListener('DOMContentLoaded', () => {
       constructor() {
         this.x = Math.random() * canvas.width;
         this.y = Math.random() * canvas.height;
-        this.size = Math.random() * 2 + 1;
+        this.size = Math.random() * 2.5 + 1.5;
         this.speedX = Math.random() * 1 - 0.5;
         this.speedY = Math.random() * 1 - 0.5;
-        this.color = Math.random() > 0.5 ? '#00f5ff' : '#7c3aed';
+        this.type = Math.random() > 0.5 ? 'cyan' : 'purple';
       }
       update() {
         this.x += this.speedX;
@@ -212,13 +210,17 @@ document.addEventListener('DOMContentLoaded', () => {
             const forceDirectionX = dx / distance;
             const forceDirectionY = dy / distance;
             const force = (120 - distance) / 120;
-            this.x += forceDirectionX * force * 5;
-            this.y += forceDirectionY * force * 5;
+            this.x += forceDirectionX * force * 4;
+            this.y += forceDirectionY * force * 4;
           }
         }
       }
-      draw() {
-        ctx.fillStyle = this.color;
+      draw(isLight) {
+        if (isLight) {
+          ctx.fillStyle = this.type === 'cyan' ? '#0284C7' : '#6D28D9';
+        } else {
+          ctx.fillStyle = this.type === 'cyan' ? '#00f5ff' : '#7c3aed';
+        }
         ctx.beginPath();
         ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
         ctx.fill();
@@ -234,20 +236,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function animateParticles() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const isLight = document.body.classList.contains('light-mode');
+
       particlesArray.forEach((p1, i) => {
         p1.update();
-        p1.draw();
+        p1.draw(isLight);
         
         // Connect particles
         for (let j = i; j < particlesArray.length; j++) {
-          const p2 = particlesArray.at(j);
+          const p2 = particlesArray[j];
           const dx = p1.x - p2.x;
           const dy = p1.y - p2.y;
           const distance = Math.sqrt(dx * dx + dy * dy);
-          if (distance < 100) {
+          if (distance < 110) {
             ctx.beginPath();
-            ctx.strokeStyle = `rgba(255, 255, 255, ${0.1 - distance/1000})`;
-            ctx.lineWidth = 0.5;
+            const alpha = (1 - distance / 110) * (isLight ? 0.25 : 0.18);
+            ctx.strokeStyle = isLight ? `rgba(2, 132, 199, ${alpha})` : `rgba(0, 245, 255, ${alpha})`;
+            ctx.lineWidth = 0.7;
             ctx.moveTo(p1.x, p1.y);
             ctx.lineTo(p2.x, p2.y);
             ctx.stroke();
