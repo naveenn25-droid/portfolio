@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naveen N | Contact</title>
+  <meta name="description" content="Get in touch with Naveen N - Cyber Security student and Full-Stack Developer.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1785864623034">
+  <style>
+    /* ── Contact Page Override ───────────────────────── */
+    body.contact-page {
+      background: #0a0a0a;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Hide default section padding, use full viewport layout */
+    .contact-hero {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 6rem 3rem 3rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .contact-label {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      color: rgba(255,255,255,0.35);
+      text-transform: uppercase;
+      margin-bottom: 2rem;
+    }
+
+    .contact-tagline {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      font-weight: 300;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.7;
+      max-width: 520px;
+      margin-bottom: 5rem;
+    }
+
+    /* Giant email pill */
+    .contact-email-wrap {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      margin-bottom: 5rem;
+    }
+
+    .contact-email-pill {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 9999px;
+      padding: 1.4rem 3.5rem;
+      text-decoration: none;
+      transition: background 0.3s, border-color 0.3s, transform 0.3s;
+      cursor: pointer;
+    }
+
+    .contact-email-pill:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(0,255,213,0.4);
+      transform: scale(1.02);
+    }
+
+    .contact-email-pill span {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(1.3rem, 4vw, 2.6rem);
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    /* Social row */
+    .contact-socials {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      margin-top: auto;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.07);
+    }
+
+    .contact-social-link {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      color: rgba(255,255,255,0.45);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-family: 'Inter', sans-serif;
+      letter-spacing: 0.04em;
+      transition: color 0.25s;
+    }
+
+    .contact-social-link:hover {
+      color: #00ffd5;
+    }
+
+    .contact-social-link svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+    }
+
+    /* Hide the standard footer on this page */
+    body.contact-page footer {
+      display: none;
+    }
+
+    /* bottom footer bar */
+    .contact-footer-bar {
+      padding: 1.5rem 3rem;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .contact-footer-bar p {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.25);
+      font-family: 'Inter', sans-serif;
+    }
+
+    @media (max-width: 640px) {
+      .contact-hero { padding: 5rem 1.5rem 2rem; }
+      .contact-email-pill { padding: 1.1rem 2rem; }
+      .contact-footer-bar { flex-direction: column; gap: 1rem; padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body class="dark-mode page-transition contact-page">
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html">NN<span>.</span></a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="coursework.html">Coursework</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="theme-toggle">
+        <button id="themeToggleBtn" aria-label="Toggle Theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button id="mobileMenuBtn" aria-label="Menu" class="mobile-menu-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="about.html" class="mobile-link">About</a></li>
+      <li><a href="skills.html" class="mobile-link">Skills</a></li>
+      <li><a href="projects.html" class="mobile-link">Projects</a></li>
+      <li><a href="coursework.html" class="mobile-link">Coursework</a></li>
+      <li><a href="contact.html" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <div class="contact-hero">
+
+      <!-- Label -->
+      <p class="contact-label">( Contact )</p>
+
+      <!-- Tagline -->
+      <p class="contact-tagline">
+        Let's work together. If you have an idea, a project, or simply want to talk about security and full-stack development, feel free to reach out. You can email me directly or drop a hi through other channels.
+      </p>
+
+      <!-- Giant Email Pill -->
+      <div class="contact-email-wrap">
+        <a href="mailto:naveenn25@karunya.edu.in" class="contact-email-pill" id="emailPill">
+          <span>naveenn25@karunya.edu.in</span>
+        </a>
+      </div>
+
+      <!-- Social Links Row -->
+      <div class="contact-socials">
+        <a href="https://github.com/naveenn25-droid" target="_blank" rel="noopener" class="contact-social-link" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/naveen-n-b17a59419" target="_blank" rel="noopener" class="contact-social-link" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          LinkedIn
+        </a>
+        <a href="https://wa.me/918838995639" target="_blank" rel="noopener" class="contact-social-link" aria-label="WhatsApp">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Minimal footer bar -->
+    <div class="contact-footer-bar">
+      <p>Built with passion by Naveen N &copy; 2025</p>
+      <p>Cyber Security Student · Full-Stack Developer</p>
+    </div>
+  </main>
+
+  <!-- Hidden standard footer (still needed for script compatibility) -->
+  <footer style="display:none;"></footer>
+
+  <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="target-cursor.js?v=1"></script>
+  <script src="scrambled-text.js?v=3"></script>
+  <script src="decrypted-text.js?v=2"></script>
+  <script src="script.js?v=1785864390935"></script>
+
+  <script>
+    // Subtle pill hover glow animation
+    const pill = document.getElementById('emailPill');
+    if (pill) {
+      pill.addEventListener('mouseenter', () => {
+        pill.style.boxShadow = '0 0 40px rgba(0,255,213,0.15), 0 0 80px rgba(0,255,213,0.05)';
+      });
+      pill.addEventListener('mouseleave', () => {
+        pill.style.boxShadow = 'none';
+      });
+    }
+  </script>
+</body>
+</html>

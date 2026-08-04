@@ -1,0 +1,58 @@
+[
+  {
+    "id": "cert-1",
+    "title": "Introduction to Cybersecurity",
+    "issuer": "Cisco Networking Academy",
+    "date": "20 Mar 2026",
+    "image": "images/cybersecurity.png",
+    "description": "Fundamental concepts in cybersecurity, protecting data and privacy, and organizational security."
+  },
+  {
+    "id": "cert-2",
+    "title": "Introduction to IoT and Digital Transformation",
+    "issuer": "Cisco Networking Academy",
+    "date": "18 Apr 2026",
+    "image": "images/iot.png",
+    "description": "Understanding IoT, digital transformation concepts, and the future of connected devices."
+  },
+  {
+    "id": "cert-3",
+    "title": "Python Essentials 1",
+    "issuer": "Cisco Networking Academy / Python Institute",
+    "date": "24 Apr 2026",
+    "image": "images/python.png",
+    "description": "Fundamental concepts of Python programming language, syntax, data structures, and functions."
+  },
+  {
+    "id": "cert-4",
+    "title": "Network Defense",
+    "issuer": "Cisco Networking Academy",
+    "date": "10 Jul 2026",
+    "image": "images/network defence .png",
+    "description": "Comprehensive understanding of network defense concepts, including protecting against vulnerabilities and defending systems."
+  },
+  {
+    "id": "cert-5",
+    "title": "Endpoint Security",
+    "issuer": "Cisco Networking Academy",
+    "date": "10 Jul 2026",
+    "image": "images/endpoint security.png",
+    "description": "Understanding endpoint security principles, protecting devices, and preventing threats at the edge of the network."
+  },
+  {
+    "id": "cert-6",
+    "title": "Cyber Threat Management",
+    "issuer": "Cisco Networking Academy",
+    "date": "10 Jul 2026",
+    "image": "images/cyber threat management.png",
+    "description": "Skills and knowledge required to identify, assess, and manage cyber threats and vulnerabilities."
+  },
+  {
+    "id": "cert-7",
+    "title": "Introduction to Modern AI",
+    "issuer": "Cisco Networking Academy",
+    "date": "10 Jul 2026",
+    "image": "images/introduction to mordern ai.png",
+    "description": "Foundational understanding of modern Artificial Intelligence, its applications, and its impact on the world."
+  }
+]

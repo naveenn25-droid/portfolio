@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naveen N | Cyber Security Portfolio</title>
+  <meta name="description" content="Portfolio of Naveen N - Computer Engineering student specializing in Cyber Security.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1785864623034">
+</head>
+<body class="dark-mode page-transition">
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html">NN<span>.</span></a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="coursework.html">Coursework</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="theme-toggle">
+        <button id="themeToggleBtn" aria-label="Toggle Theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <!-- Mobile Menu Toggle -->
+        <button id="mobileMenuBtn" aria-label="Menu" class="mobile-menu-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="about.html" class="mobile-link">About</a></li>
+      <li><a href="skills.html" class="mobile-link">Skills</a></li>
+      <li><a href="projects.html" class="mobile-link">Projects</a></li>
+      <li><a href="coursework.html" class="mobile-link">Coursework</a></li>
+      <li><a href="contact.html" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+<main>
+<section id="projects" class="section section-hidden">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+          <!-- Featured Project: SecureAuth Pro -->
+          <div class="project-card featured">
+            <div class="project-image-placeholder">
+              <div class="browser-mockup">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-content" style="padding: 0; display: block; overflow: hidden; height: 100%;">
+                  <img src="images/secureauth_pro_hud.png" alt="SecureAuth Pro Dashboard" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>SecureAuth Pro: Enterprise Authentication System</h3>
+              <div class="tech-stack">
+                <span class="badge">React</span>
+                <span class="badge">Node.js</span>
+                <span class="badge">PostgreSQL</span>
+                <span class="badge">Cyber Security</span>
+              </div>
+              <ul class="project-highlights">
+                <li>Developed an enterprise-grade authentication platform adhering to OWASP Top 10 guidelines.</li>
+                <li>Implemented advanced defenses against SQLi, XSS, CSRF, and brute force attacks.</li>
+                <li>Engineered secure token management with Argon2id hashing and JWT rotation.</li>
+                <li>Designed a premium glassmorphism dark-theme UI with interactive security dashboards.</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/naveenn25-droid/Secure_Login.git" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub Repository</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured Project: Lumen & Co. -->
+          <div class="project-card featured">
+            <div class="project-image-placeholder">
+              <div class="browser-mockup">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-content" style="padding: 0; display: block; overflow: hidden; height: 100%;">
+                  <img src="images/lumen_co_preview.png" alt="Lumen & Co. Lifestyle E-Commerce" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Lumen & Co. Lifestyle E-Commerce</h3>
+              <div class="tech-stack">
+                <span class="badge">React</span>
+                <span class="badge">Vite</span>
+                <span class="badge">GSAP</span>
+                <span class="badge">Framer Motion</span>
+              </div>
+              <ul class="project-highlights">
+                <li>Developed a fully functional, premium e-commerce web application with cart management and multi-step checkout.</li>
+                <li>Engineered fluid GSAP-powered scroll animations and page transitions using Framer Motion.</li>
+                <li>Implemented client-side persistent cart storage utilizing the browser's localStorage API.</li>
+                <li>Designed a refined UI emphasizing restrained typography, premium imagery, and generous whitespace.</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://naveenn25-droid.github.io/final-mini-project/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Preview</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured Project: Sushanth Abhishek Portfolio -->
+          <div class="project-card featured">
+            <div class="project-image-placeholder">
+              <div class="browser-mockup">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-content" style="padding: 0; display: block; overflow: hidden; height: 100%;">
+                  <img src="images/abhishek_portfolio.png" alt="Sushanth Abhishek Creative Portfolio" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Sushanth Abhishek S - Creative Portfolio</h3>
+              <div class="tech-stack">
+                <span class="badge" style="background: rgba(147, 51, 234, 0.2); color: #c084fc; border-color: rgba(147, 51, 234, 0.5);">Freelance Client Project</span>
+                <span class="badge">TanStack Start</span>
+                <span class="badge">React 19</span>
+                <span class="badge">Tailwind v4</span>
+                <span class="badge">Framer Motion</span>
+              </div>
+              <ul class="project-highlights">
+                <li>Developed this custom portfolio as a freelance project for a professional videographer and visual storyteller.</li>
+                <li>Built a cinematic, highly interactive interface featuring 3D hover effects, fluid animations, and custom cursors.</li>
+                <li>Leveraged modern SSR architecture with TanStack Router, Vite, and Nitro engine for blazing-fast performance.</li>
+                <li>Integrated Radix UI primitives and complex scroll-triggered reveals using Framer Motion.</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://abhisheks-portfoli0.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Preview</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured Project: AI Virtual Mouse & Gesture OS -->
+          <div class="project-card featured">
+            <div class="project-image-placeholder">
+              <div class="browser-mockup">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-content" style="padding: 0; display: block; overflow: hidden; height: 100%;">
+                  <img src="images/gesture_control_hud.png" alt="AI Virtual Mouse & Multimodal Gesture OS HUD" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>AI Virtual Mouse & Multimodal Gesture OS</h3>
+              <div class="tech-stack">
+                <span class="badge">Python</span>
+                <span class="badge">OpenCV</span>
+                <span class="badge">MediaPipe</span>
+                <span class="badge">PyAutoGUI</span>
+              </div>
+              <ul class="project-highlights">
+                <li>Engineered real-time hand-landmark tracking with velocity-based cursor acceleration profiles.</li>
+                <li>Implemented contactless physics-based gesture emulations for click, drag-and-drop, and scroll.</li>
+                <li>Designed Google Slides mode featuring an animated virtual laser pointer with idle fading.</li>
+                <li>Integrated context-aware voice command recognition with hand gesture confirmation overlays.</li>
+                <li>Created a dynamic Heads-Up Display (HUD) showing FPS, system metrics, and voice waveforms.</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/naveenn25-droid/AI_VIRTUAL_MOUSE.git" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub Repository</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured Project -->
+          <div class="project-card featured">
+            <div class="project-image-placeholder">
+              <div class="browser-mockup">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-content" style="padding: 0; display: block; overflow: hidden; height: 100%;">
+                  <img src="images/campus_connector_hud.png" alt="Campus Connector Students P2P Exchange HUD" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Students Peer-to-Peer Exchange Platform</h3>
+              <div class="tech-stack">
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+                <span class="badge">JavaScript</span>
+              </div>
+              <ul class="project-highlights">
+                <li>Developed a responsive platform for students to exchange resources and notes.</li>
+                <li>Implemented secure user authentication and role-based access.</li>
+                <li>Optimized front-end performance for smooth rendering across devices.</li>
+                <li>Integrated clean UI/UX with modern CSS features.</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/naveenn25-droid/campus_connector.git" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub Repository</a>
+                <a href="https://campusconnect0r.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Preview Website</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Upcoming Project Placeholder -->
+          <div class="project-card placeholder-card">
+            <div class="pulse-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <h3>More projects coming soon</h3>
+            <p>Currently building something awesome...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container footer-content">
+      <p>Built with passion by Naveen N &copy; 2025</p>
+      <div class="social-links">
+        <a href="#" aria-label="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        <a href="mailto:naveenn25@karunya.edu.in" aria-label="Email"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <!-- Include GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  
+  <script src="target-cursor.js?v=1"></script>
+  <script src="scrambled-text.js?v=3"></script>
+  <script src="decrypted-text.js?v=2"></script>
+  <script src="script.js?v=1785864390935"></script>
+</body>
+</html>

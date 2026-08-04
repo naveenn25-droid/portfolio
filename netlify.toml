@@ -1,0 +1,7 @@
+[build]
+  publish = "public"
+
+[[redirects]]
+  from = "/api/*"
+  to = "https://portfolio-backend-8c6n.onrender.com/:splat"
+  status = 200

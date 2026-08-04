@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm run start --prefix backend",
+    "dev": "npm run dev --prefix backend",
+    "build": "echo \"No build required. The 'public' directory is ready for deployment.\""
+  },
+  "dependencies": {
+    "gsap": "^3.15.0",
+    "motion": "^12.42.2"
+  }
+}
