@@ -281,7 +281,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Intersection Observer for Animations (Scroll reveal & Skills)
   const observerOptions = {
-    threshold: 0.2
+    threshold: 0.01,
+    rootMargin: '50px 0px 50px 0px'
   };
 
   const observer = new IntersectionObserver((entries) => {
@@ -301,6 +302,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }, observerOptions);
 
   document.querySelectorAll('.section-hidden').forEach(section => {
+    const rect = section.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      section.classList.add('section-visible');
+    }
     observer.observe(section);
   });
 
